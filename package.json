@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "pnpm generate:sitemap && tsc -b && vite build",
+    "build": "pnpm generate:sitemap && pnpm generate:robots && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "generate:sitemap": "tsx --env-file=.env scripts/generate-sitemap.ts",
+    "generate:robots": "tsx --env-file=.env scripts/generate-robots.ts",
     "zip": "pnpm build && cd dist/ && bestzip --level 9 ../pouch.zip *"
   },
   "dependencies": {

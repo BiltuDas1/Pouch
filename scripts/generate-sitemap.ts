@@ -17,7 +17,7 @@ const projectRoot = process.cwd();
 const srcDir = path.join(projectRoot, "src");
 const modulesDir = path.join(srcDir, "modules");
 const publicDir = path.join(projectRoot, "public");
-const outputPath = path.join(publicDir, "sitemap.xml");
+const outputPath = path.join(publicDir, "map.xml");
 
 const moduleFiles = globbySync("*/main.tsx", {
   cwd: modulesDir,
