@@ -26,7 +26,10 @@ dist-ssr
 .env
 
 # Sitemap
-/public/sitemap.xml
+/public/map.xml
+
+# Robots
+/public/robots.txt
 
 # Archive
 *.zip
